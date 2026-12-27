@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/multi-telegram-bot.onrender.com.ico",
     "slug": "all-telegram-bots",
     "status": "down",
-    "uptime": "96.65%",
-    "uptimeDay": "79.95%",
-    "uptimeWeek": "64.80%",
-    "uptimeMonth": "90.26%",
-    "uptimeYear": "96.65%",
+    "uptime": "96.64%",
+    "uptimeDay": "78.04%",
+    "uptimeWeek": "64.53%",
+    "uptimeMonth": "90.20%",
+    "uptimeYear": "96.64%",
     "time": 11593,
     "timeDay": 7877,
     "timeWeek": 13404,
@@ -32,7 +32,8 @@
       "2026-12-23": 296,
       "2026-12-24": 771,
       "2026-12-25": 785,
-      "2026-12-26": 289
+      "2026-12-26": 289,
+      "2026-12-27": 27
     }
   }
 ]
